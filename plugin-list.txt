@@ -1,0 +1,20 @@
+=== ACTIVE PLUGINS ===
+1. Elementor (Page Builder)
+2. Hostinger Easy Onboarding
+3. LiteSpeed Cache
+4. Subscriptions For WooCommerce
+5. UpdraftPlus - Backup/Restore
+6. WavesAI Lead Capture (custom)
+7. WavesAI Studio (custom - core plugin)
+8. WooCommerce
+9. WooCommerce Stripe Gateway
+10. WPCode Lite (code snippets)
+11. WPS Cleaner
+12. WPS Hide Login (security - login URL: /wavesai-secure/)
+
+=== INACTIVE PLUGINS ===
+1. Hostinger Reach
+2. Wordfence Security
+
+=== THEME ===
+Astra (active)
